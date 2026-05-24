@@ -15,7 +15,6 @@
 - 🚀 Building projects to improve problem-solving & development skills
 
 
-
 ---
 
 ### 📚 Currently Exploring
@@ -35,7 +34,7 @@
 
 ---
 ## 💻 Tech Stack
-**Languages:** C, C++, Java
+**Languages:** C, C++, Java.
 **Web:** HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js  
 **Databases:** MySQL, MongoDB  
 **Tools:** Git, GitHub, Terminal (Basic)
