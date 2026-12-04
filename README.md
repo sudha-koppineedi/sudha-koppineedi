@@ -35,10 +35,15 @@
 
 ---
 ## 💻 Tech Stack
+
 **Languages:** Java, Python, C, C++, JavaScript.
+
 **Web:** HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js, REST APIs,React.js.
+
 **Databases:** MySQL, MongoDB.
+
 **Tools:** Git, GitHub, Postman, Streamlit, GitBash, VS code.
+
 **Machine Learning:** Pandas, Scikit-learn, XGBoost.
 
 
