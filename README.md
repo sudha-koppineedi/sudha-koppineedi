@@ -58,10 +58,17 @@
   <img src="https://img.shields.io/badge/Eventure-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="(https://sudha-koppineedi.github.io/Music-player-UI/)">
-  <img src="https://img.shields.io/badge/Spotify%20Clone-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="(https://loan-risk-assessment-sudha.streamlit.app//)">
+   <img src="https://img.shields.io/badge/Loan%20Risk%20ML-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
+<a href="https://sudha-koppineedi.github.io/Applyly/">
+  <img src="https://img.shields.io/badge/Applyly-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://sudha-koppineedi.github.io/Placement-Hub/">
+  <img src="https://img.shields.io/badge/Placement%20Hub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 <a href="https://sudha-koppineedi.github.io/AlgoWatch/">
   <img src="https://img.shields.io/badge/AlgoWatch-181717?style=for-the-badge&logo=github&logoColor=white" />
