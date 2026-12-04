@@ -10,18 +10,15 @@
 ---
 
 ### 🧑‍💻 About Me
-- 🎓 CSE Student at **Aditya University**
-- 🌱 Currently learning **MERN Stack** & **DSA**
-- 🚀 Building projects to improve problem-solving & development skills
 
+- 🎓 CSE Student at **Aditya University**
+- **MERN Stack** | **Java**
 
 
 ---
 
 ### 📚 Currently Exploring
-- MERN Stack
-- Advanced JavaScript
-- Backend APIs
+- Machine Learning
 - Problem Solving & DSA
 - Competitive Programming
 
